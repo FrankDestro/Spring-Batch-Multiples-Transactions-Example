@@ -1,124 +1,18 @@
-2025-12-14 14:10:53.620 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 2896571 (/media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions)
-2025-12-14 14:10:53.622 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
-2025-12-14 14:10:54.101 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
-2025-12-14 14:10:54.220 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@c2584d3
-2025-12-14 14:10:54.222 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
-2025-12-14 14:10:54.478 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.248 seconds (process running for 1.65)
-2025-12-14 14:10:54.480 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
-2025-12-14 14:10:54.483 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
-2025-12-14 14:10:54.487 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@642a16aa
-2025-12-14 14:10:54.487 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
-2025-12-14 14:10:54.554 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=6, type=class java.lang.Long, identifying=true}'}]
-2025-12-14 14:10:54.580 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
-2025-12-14 14:10:57.829 INFO  [main] o.s.batch.core.step.AbstractStep - Step: [step] executed in 3s249ms
-2025-12-14 14:10:57.843 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] completed with the following parameters: [{'run.id':'{value=6, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 3s275ms
-2025-12-14 14:10:57.848 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
-2025-12-14 14:10:57.854 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
-2025-12-14 14:10:57.854 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
-2025-12-14 14:10:57.855 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
-2025-12-14 14:25:49.124 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 2911875 (/media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions)
-2025-12-14 14:25:49.125 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
-2025-12-14 14:25:49.598 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
-2025-12-14 14:25:49.709 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2bc426f0
-2025-12-14 14:25:49.710 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
-2025-12-14 14:25:49.940 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.18 seconds (process running for 1.532)
-2025-12-14 14:25:49.942 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
-2025-12-14 14:25:49.944 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
-2025-12-14 14:25:49.949 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57ddd45b
-2025-12-14 14:25:49.949 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
-2025-12-14 14:25:50.016 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=7, type=class java.lang.Long, identifying=true}'}]
-2025-12-14 14:25:50.040 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
-2025-12-14 14:25:50.190 INFO  [main] o.s.batch.core.step.AbstractStep - Step: [step] executed in 149ms
-2025-12-14 14:25:50.204 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] completed with the following parameters: [{'run.id':'{value=7, type=class java.lang.Long, identifying=true}'}] and the following status: [FAILED] in 176ms
-2025-12-14 14:25:50.217 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
-2025-12-14 14:25:50.223 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
-2025-12-14 14:25:50.223 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
-2025-12-14 14:25:50.225 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
-2025-12-14 14:26:15.235 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 2912578 (/media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions)
-2025-12-14 14:26:15.236 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
-2025-12-14 14:26:15.706 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
-2025-12-14 14:26:15.827 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2100d047
-2025-12-14 14:26:15.828 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
-2025-12-14 14:26:16.052 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.182 seconds (process running for 1.538)
-2025-12-14 14:26:16.054 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
-2025-12-14 14:26:16.057 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
-2025-12-14 14:26:16.061 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a9c5b75
-2025-12-14 14:26:16.061 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
-2025-12-14 14:26:16.124 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=8, type=class java.lang.Long, identifying=true}'}]
-2025-12-14 14:26:16.148 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
-2025-12-14 14:26:20.333 INFO  [main] o.s.batch.core.step.AbstractStep - Step: [step] executed in 4s184ms
-2025-12-14 14:26:20.352 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] completed with the following parameters: [{'run.id':'{value=8, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 4s213ms
-2025-12-14 14:26:20.357 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
-2025-12-14 14:26:20.363 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
-2025-12-14 14:26:20.364 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
-2025-12-14 14:26:20.365 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
-2025-12-14 14:41:26.046 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 2928511 (/media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions)
-2025-12-14 14:41:26.048 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
-2025-12-14 14:41:26.519 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
-2025-12-14 14:41:26.630 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2bc426f0
-2025-12-14 14:41:26.631 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
-2025-12-14 14:41:26.858 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.169 seconds (process running for 1.523)
-2025-12-14 14:41:26.860 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
-2025-12-14 14:41:26.863 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
-2025-12-14 14:41:26.868 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57ddd45b
-2025-12-14 14:41:26.868 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
-2025-12-14 14:41:26.951 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=9, type=class java.lang.Long, identifying=true}'}]
-2025-12-14 14:41:26.977 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
-2025-12-14 14:41:30.141 INFO  [main] o.s.batch.core.step.AbstractStep - Step: [step] executed in 3s163ms
-2025-12-14 14:41:30.152 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] completed with the following parameters: [{'run.id':'{value=9, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 3s189ms
-2025-12-14 14:41:30.156 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
-2025-12-14 14:41:30.162 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
-2025-12-14 14:41:30.162 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
-2025-12-14 14:41:30.164 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
-2025-12-14 14:49:51.847 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 2937477 (/media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions)
-2025-12-14 14:49:51.849 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
-2025-12-14 14:49:52.316 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
-2025-12-14 14:49:52.431 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b74b35
-2025-12-14 14:49:52.433 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
-2025-12-14 14:49:52.665 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.17 seconds (process running for 1.511)
-2025-12-14 14:49:52.667 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
-2025-12-14 14:49:52.669 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
-2025-12-14 14:49:52.673 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@642ee49c
-2025-12-14 14:49:52.674 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
-2025-12-14 14:49:52.740 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=10, type=class java.lang.Long, identifying=true}'}]
-2025-12-14 14:49:52.765 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
-2025-12-14 14:49:53.268 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
-2025-12-14 14:49:53.274 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
-2025-12-14 14:49:53.274 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
-2025-12-14 14:49:53.276 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
-2025-12-14 15:02:09.416 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 2950519 (/media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions)
-2025-12-14 15:02:09.418 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
-2025-12-14 15:02:09.898 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
-2025-12-14 15:02:10.021 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bd51d3e
-2025-12-14 15:02:10.022 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
-2025-12-14 15:02:10.279 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.217 seconds (process running for 1.599)
-2025-12-14 15:02:10.281 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
-2025-12-14 15:02:10.284 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
-2025-12-14 15:02:10.288 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@de81be1
-2025-12-14 15:02:10.289 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
-2025-12-14 15:02:10.368 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=11, type=class java.lang.Long, identifying=true}'}]
-2025-12-14 15:02:10.396 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
-2025-12-14 15:02:14.173 INFO  [main] o.s.batch.core.step.AbstractStep - Step: [step] executed in 3s776ms
-2025-12-14 15:02:14.190 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] completed with the following parameters: [{'run.id':'{value=11, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 3s808ms
-2025-12-14 15:02:14.196 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
-2025-12-14 15:02:14.203 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
-2025-12-14 15:02:14.203 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
-2025-12-14 15:02:14.205 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
-2025-12-14 15:03:05.676 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 2951778 (/media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/spring-batch-transactions)
-2025-12-14 15:03:05.677 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
-2025-12-14 15:03:06.144 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
-2025-12-14 15:03:06.266 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@30ca0779
-2025-12-14 15:03:06.267 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
-2025-12-14 15:03:06.512 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.186 seconds (process running for 1.533)
-2025-12-14 15:03:06.515 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
-2025-12-14 15:03:06.517 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
-2025-12-14 15:03:06.522 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e28fee1
-2025-12-14 15:03:06.522 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
-2025-12-14 15:03:06.586 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=12, type=class java.lang.Long, identifying=true}'}]
-2025-12-14 15:03:06.612 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
-2025-12-14 15:03:09.712 INFO  [main] o.s.batch.core.step.AbstractStep - Step: [step] executed in 3s99ms
-2025-12-14 15:03:09.726 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] completed with the following parameters: [{'run.id':'{value=12, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 3s126ms
-2025-12-14 15:03:09.732 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
-2025-12-14 15:03:09.739 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
-2025-12-14 15:03:09.739 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
-2025-12-14 15:03:09.740 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-20 11:59:13.228 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Starting SpringBatchTransactionsApplication using Java 21.0.9 with PID 17124 (/media/franklyn/Projetos2/IdeaProjects/Spring Batch Multiples Transactions/spring-batch-transactions/build/classes/java/main started by franklyn in /media/franklyn/Projetos2/IdeaProjects/Spring Batch Multiples Transactions/spring-batch-transactions)
+2025-12-20 11:59:13.231 INFO  [main] c.s.t.SpringBatchTransactionsApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-20 11:59:13.721 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-20 11:59:13.856 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@714f3da4
+2025-12-20 11:59:13.857 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-20 11:59:14.082 INFO  [main] c.s.t.SpringBatchTransactionsApplication - Started SpringBatchTransactionsApplication in 1.228 seconds (process running for 1.593)
+2025-12-20 11:59:14.084 INFO  [main] o.s.b.a.b.JobLauncherApplicationRunner - Running default command line with: []
+2025-12-20 11:59:14.086 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-12-20 11:59:14.136 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@661fe025
+2025-12-20 11:59:14.137 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-12-20 11:59:14.204 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] launched with the following parameters: [{'run.id':'{value=1, type=class java.lang.Long, identifying=true}'}]
+2025-12-20 11:59:14.230 INFO  [main] o.s.batch.core.job.SimpleStepHandler - Executing step: [step]
+2025-12-20 11:59:14.427 INFO  [main] o.s.batch.core.step.AbstractStep - Step: [step] executed in 196ms
+2025-12-20 11:59:14.445 INFO  [main] o.s.b.c.l.s.TaskExecutorJobLauncher - Job: [SimpleJob: [name=job]] completed with the following parameters: [{'run.id':'{value=1, type=class java.lang.Long, identifying=true}'}] and the following status: [FAILED] in 227ms
+2025-12-20 11:59:14.450 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-12-20 11:59:14.475 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-12-20 11:59:14.475 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-20 11:59:14.477 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

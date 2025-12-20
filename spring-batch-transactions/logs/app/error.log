@@ -1,4 +1,4 @@
-2025-12-14 14:25:50.187 ERROR [main] o.s.batch.core.step.AbstractStep - Encountered an error executing step step in job job
+2025-12-20 11:59:14.425 ERROR [main] o.s.batch.core.step.AbstractStep - Encountered an error executing step step in job job
 org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO pessoa (id, nome, email, data_nascimento, idade) VALUES (?, ?, ?, ?, ?)]; Duplicate entry '200' for key 'pessoa.PRIMARY'
 	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:138)
 	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107)
